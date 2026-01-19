@@ -1,0 +1,135 @@
+.hero{
+    border: solid 2px rgb(20, 196, 35);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 4rem;
+   
+
+    
+
+    .content{
+        //max-width: 450px;
+        //display: flex;
+        border: solid 2px blueviolet;
+        height: 400px;
+        width:400px;
+
+
+        h1{
+            font-size: 3rem;
+            font-weight: 700;
+            margin: 1.5rem 0;
+            text-shadow: 0px 6px 2px rgba(0, 0, 0, 0.25);
+        }
+        .text{
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            border: solid 2px green;
+        }
+    }
+ 
+}
+
+
+
+.boxButton{
+    display: flex;
+    gap: 1rem;
+    a{
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        background-color: #007454;
+        color: white;
+        font-weight: 500;
+        &:hover{
+            background-color:#02634c ;
+        }
+        &:nth-child(2){
+            border: solid 2px #007454;
+            background-color: white;
+            color: #00745a;
+        }
+    }
+}
+
+   .imgMedico{
+       //height: 50rem;
+       //width: 50rem;
+        border: solid 2px yellow ;
+        display: flex;
+        justify-content: center;
+        
+    img{
+        border: solid 2px red;
+        width: 100%;
+        max-width: 450px;
+        border-radius: 12px;
+        
+        
+
+    }
+}
+
+@media(max-width: 900px){
+    .hero{
+        flex-direction: column;
+        text-align:center;
+    }
+    // .imgMedico{
+        
+    // }
+}
+
+
+.missao{
+    border: solid 2px yellow;
+    background-color: #00745a;
+    color: white;
+    padding: 4rem 6rem;
+    h2{
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+    &_text{
+        font-size: 1.1rem;
+        margin-bottom: 3rem;
+    }
+    &_cards{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+        &_card{
+            border: solid 2px red;
+            width: 27vw;
+            height: 30vh;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border-radius: 12px;
+            padding: 0 3rem;
+            text-align: center;
+            gap: 2rem;
+        }
+    }
+
+    section{
+        &:nth-child(3) {
+            background-color: white;
+            color: black;
+
+            .missao_card {
+                border: solid 2px black;
+                width: 20vw;
+                height: 30vh;
+                h3{
+                    font-size: 2.5rem;
+                    color: #007454;
+                }
+            }
+        }
+    }
